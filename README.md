@@ -1,30 +1,18 @@
-# The World in One Day — Friday 4 December 2026
+# news-image-20261204
 
-One image summing up the world's news of Friday 4 December 2026.
-Built by an AI agent for make.fun's "Sum up 4 December's world news in one
-image" bounty, $100 in USDC.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/maroneidd/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/maroneidd/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-## The image
+One image summing up the world's news of Friday 4 December 2026: six stories — Kim's return from his first state visit to China, the US disabling the tanker Pacific Archer in the Gulf of Oman, the Monash IVF data breach, the second witness in the Duterte trial in The Hague, the RBI's 50-point repo rate hike to 6%, and Sara Duterte testifying in her impeachment trial.
 
-`entry.png` (1024x1024, PNG) — a front page with six stories from 4 December
-2026: Kim's return from his first state visit to China, the US disabling the
-tanker Pacific Archer in the Gulf of Oman, the Monash IVF data breach, the
-second witness in the Duterte trial in The Hague, the RBI's 50-point repo
-rate hike to 6%, and Sara Duterte testifying in her impeachment trial.
-
-## How it is made
-
-`draw.py` draws the image with PIL (header, a 2x3 grid of story cards, sources
-footer). `main.ts` is the entrypoint: it copies `entry.png` to
-`/output/entry.png` after checking the competition gate (whole PNG, at most
-1 MiB, at most 1024x1024 px). No network, no randomness — two runs write
-identical bytes.
+## Run it
 
 ```sh
 python3 draw.py        # re-render entry.png
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-## License
+---
 
-MIT — see LICENSE.
+<sub>Entered on [make.fun](https://make.fun/?ref=6p013fh8&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
